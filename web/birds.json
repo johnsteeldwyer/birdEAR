@@ -12,7 +12,7 @@
   },
   {
    "id": "mimics",
-   "name": "Mimics",
+   "name": "Mimics and varied singers",
    "texture": "song"
   },
   {
@@ -27,12 +27,12 @@
   },
   {
    "id": "hooters",
-   "name": "Owls and doves",
+   "name": "Owls, doves and other cooers",
    "texture": "hoot"
   },
   {
    "id": "corvids",
-   "name": "Crows and jays",
+   "name": "Crows, jays and other harsh voices",
    "texture": "harsh"
   },
   {
@@ -42,12 +42,12 @@
   },
   {
    "id": "raptors",
-   "name": "Hawks and eagles",
+   "name": "Hawks, eagles and falcons",
    "texture": "scream"
   },
   {
    "id": "warblers",
-   "name": "High, thin warblers",
+   "name": "High, thin singers",
    "texture": "thin"
   },
   {
@@ -64,6 +64,51 @@
    "id": "buglers",
    "name": "Geese, swans and cranes",
    "texture": "honk"
+  },
+  {
+   "id": "chirpers",
+   "name": "Finches and other chirpers",
+   "texture": "chirp"
+  },
+  {
+   "id": "blackbirds",
+   "name": "Blackbirds and grackles",
+   "texture": "creak"
+  },
+  {
+   "id": "buzzers",
+   "name": "Hummingbirds and tiny buzzers",
+   "texture": "buzz"
+  },
+  {
+   "id": "gamebirds",
+   "name": "Quail, turkeys and other ground birds",
+   "texture": "crow"
+  },
+  {
+   "id": "ducks",
+   "name": "Ducks",
+   "texture": "quack"
+  },
+  {
+   "id": "marsh",
+   "name": "Coots, grebes and marsh birds",
+   "texture": "cackle"
+  },
+  {
+   "id": "herons",
+   "name": "Herons and other croakers",
+   "texture": "croak"
+  },
+  {
+   "id": "shorebirds",
+   "name": "Shorebirds",
+   "texture": "peep"
+  },
+  {
+   "id": "seabirds",
+   "name": "Gulls and seabirds",
+   "texture": "squawk"
   }
  ],
  "birds": [
@@ -73,6 +118,12 @@
    "scientificName": "Turdus migratorius",
    "group": "carolers",
    "isFamiliar": true,
+   "sightings": 445050,
+   "regions": {
+    "Nevada": 1564,
+    "Florida": 2576,
+    "Georgia": 4256
+   },
    "description": "Rich, rolling phrases: cheerily, cheer up, cheer up.",
    "aliases": []
   },
@@ -82,6 +133,10 @@
    "scientificName": "Piranga olivacea",
    "group": "carolers",
    "isFamiliar": false,
+   "sightings": 26767,
+   "regions": {
+    "Georgia": 448
+   },
    "description": "Like a robin with a sore throat: hoarse, burry phrases.",
    "aliases": []
   },
@@ -91,6 +146,10 @@
    "scientificName": "Pheucticus ludovicianus",
    "group": "carolers",
    "isFamiliar": false,
+   "sightings": 52813,
+   "regions": {
+    "Georgia": 621
+   },
    "description": "Like a robin that took singing lessons: sweeter, faster and smoother.",
    "aliases": []
   },
@@ -100,6 +159,11 @@
    "scientificName": "Vireo olivaceus",
    "group": "carolers",
    "isFamiliar": false,
+   "sightings": 35208,
+   "regions": {
+    "Florida": 1518,
+    "Georgia": 434
+   },
    "description": "Short phrases with a pause after each, repeated all day: here I am, where are you?",
    "aliases": []
   },
@@ -109,6 +173,10 @@
    "scientificName": "Hylocichla mustelina",
    "group": "thrushes",
    "isFamiliar": false,
+   "sightings": 18664,
+   "regions": {
+    "Georgia": 431
+   },
    "description": "A flute-like ee-oh-lay that ends in a shimmering trill.",
    "aliases": []
   },
@@ -118,6 +186,11 @@
    "scientificName": "Catharus guttatus",
    "group": "thrushes",
    "isFamiliar": false,
+   "sightings": 63673,
+   "regions": {
+    "Nevada": 228,
+    "Georgia": 985
+   },
    "description": "One long clear note, then a swirl of echoing flute notes.",
    "aliases": []
   },
@@ -127,6 +200,8 @@
    "scientificName": "Catharus fuscescens",
    "group": "thrushes",
    "isFamiliar": false,
+   "sightings": 12552,
+   "regions": {},
    "description": "A breathy spiral that rolls downward: veer, veer, veer.",
    "aliases": []
   },
@@ -136,6 +211,11 @@
    "scientificName": "Catharus ustulatus",
    "group": "thrushes",
    "isFamiliar": false,
+   "sightings": 31040,
+   "regions": {
+    "Florida": 1329,
+    "Georgia": 273
+   },
    "description": "Flute notes that spiral upward and thin out at the top.",
    "aliases": []
   },
@@ -145,6 +225,13 @@
    "scientificName": "Mimus polyglottos",
    "group": "mimics",
    "isFamiliar": true,
+   "sightings": 243168,
+   "regions": {
+    "Nevada": 1808,
+    "Hawaii": 308,
+    "Florida": 25227,
+    "Georgia": 5291
+   },
    "description": "Copies other sounds and repeats each one three or more times.",
    "aliases": []
   },
@@ -154,6 +241,11 @@
    "scientificName": "Toxostoma rufum",
    "group": "mimics",
    "isFamiliar": false,
+   "sightings": 48945,
+   "regions": {
+    "Florida": 4637,
+    "Georgia": 2845
+   },
    "description": "Copies and invents phrases, usually saying each one twice.",
    "aliases": []
   },
@@ -163,6 +255,11 @@
    "scientificName": "Dumetella carolinensis",
    "group": "mimics",
    "isFamiliar": false,
+   "sightings": 103008,
+   "regions": {
+    "Florida": 7151,
+    "Georgia": 1253
+   },
    "description": "A squeaky jumble with little repetition, plus a cat-like mew.",
    "aliases": []
   },
@@ -172,6 +269,12 @@
    "scientificName": "Sturnus vulgaris",
    "group": "mimics",
    "isFamiliar": false,
+   "sightings": 171969,
+   "regions": {
+    "Nevada": 404,
+    "Florida": 3950,
+    "Georgia": 732
+   },
    "description": "Wheezes, clicks, rattles and sliding wolf whistles run together.",
    "aliases": [
     "common starling"
@@ -183,6 +286,12 @@
    "scientificName": "Cardinalis cardinalis",
    "group": "whistlers",
    "isFamiliar": true,
+   "sightings": 379990,
+   "regions": {
+    "Hawaii": 2454,
+    "Florida": 21144,
+    "Georgia": 7107
+   },
    "description": "Loud slurred whistles: cheer, cheer, birdie, birdie, birdie.",
    "aliases": [
     "redbird"
@@ -194,6 +303,11 @@
    "scientificName": "Thryothorus ludovicianus",
    "group": "whistlers",
    "isFamiliar": false,
+   "sightings": 102180,
+   "regions": {
+    "Florida": 6360,
+    "Georgia": 4345
+   },
    "description": "A loud, rolling three-part phrase: teakettle, teakettle, teakettle.",
    "aliases": []
   },
@@ -203,6 +317,10 @@
    "scientificName": "Icterus galbula",
    "group": "whistlers",
    "isFamiliar": false,
+   "sightings": 69631,
+   "regions": {
+    "Georgia": 238
+   },
    "description": "Short, rich, flute-like whistles with uneven pauses.",
    "aliases": []
   },
@@ -212,6 +330,11 @@
    "scientificName": "Sturnella magna",
    "group": "whistlers",
    "isFamiliar": false,
+   "sightings": 18847,
+   "regions": {
+    "Florida": 2368,
+    "Georgia": 245
+   },
    "description": "Thin, sad, sliding whistles: spring of the year.",
    "aliases": []
   },
@@ -221,6 +344,10 @@
    "scientificName": "Zonotrichia albicollis",
    "group": "whistlers",
    "isFamiliar": false,
+   "sightings": 123395,
+   "regions": {
+    "Georgia": 1054
+   },
    "description": "Pure, wavering whistles: old Sam Peabody, Peabody.",
    "aliases": []
   },
@@ -230,6 +357,12 @@
    "scientificName": "Spizella passerina",
    "group": "trillers",
    "isFamiliar": true,
+   "sightings": 121392,
+   "regions": {
+    "Nevada": 446,
+    "Florida": 1346,
+    "Georgia": 2703
+   },
    "description": "A long, dry, even trill, like a sewing machine.",
    "aliases": []
   },
@@ -239,6 +372,11 @@
    "scientificName": "Junco hyemalis",
    "group": "trillers",
    "isFamiliar": false,
+   "sightings": 252106,
+   "regions": {
+    "Nevada": 1099,
+    "Georgia": 726
+   },
    "description": "A short, ringing trill, more musical than a Chipping Sparrow.",
    "aliases": [
     "slate colored junco"
@@ -250,6 +388,11 @@
    "scientificName": "Setophaga pinus",
    "group": "trillers",
    "isFamiliar": false,
+   "sightings": 34638,
+   "regions": {
+    "Florida": 5249,
+    "Georgia": 1991
+   },
    "description": "A soft, sweet trill, often changing slightly in loudness.",
    "aliases": []
   },
@@ -259,6 +402,8 @@
    "scientificName": "Helmitheros vermivorum",
    "group": "trillers",
    "isFamiliar": false,
+   "sightings": 4207,
+   "regions": {},
    "description": "A fast, thin, insect-like buzz of a trill.",
    "aliases": []
   },
@@ -268,6 +413,11 @@
    "scientificName": "Melospiza georgiana",
    "group": "trillers",
    "isFamiliar": false,
+   "sightings": 30248,
+   "regions": {
+    "Florida": 1567,
+    "Georgia": 508
+   },
    "description": "A slow, sweet trill where you can hear each separate note.",
    "aliases": []
   },
@@ -277,6 +427,12 @@
    "scientificName": "Zenaida macroura",
    "group": "hooters",
    "isFamiliar": true,
+   "sightings": 298327,
+   "regions": {
+    "Nevada": 1529,
+    "Florida": 15877,
+    "Georgia": 2752
+   },
    "description": "A mournful coo-OO-oo, oo, oo, with a rise near the start.",
    "aliases": []
   },
@@ -286,6 +442,12 @@
    "scientificName": "Streptopelia decaocto",
    "group": "hooters",
    "isFamiliar": false,
+   "sightings": 79463,
+   "regions": {
+    "Nevada": 647,
+    "Florida": 6745,
+    "Georgia": 296
+   },
    "description": "A steady three-part coo: coo-COO-cup, over and over.",
    "aliases": [
     "collared dove"
@@ -297,6 +459,12 @@
    "scientificName": "Bubo virginianus",
    "group": "hooters",
    "isFamiliar": true,
+   "sightings": 87655,
+   "regions": {
+    "Nevada": 882,
+    "Florida": 2879,
+    "Georgia": 406
+   },
    "description": "Deep, soft, stuttering hoots: who's awake? me too.",
    "aliases": []
   },
@@ -306,6 +474,11 @@
    "scientificName": "Strix varia",
    "group": "hooters",
    "isFamiliar": true,
+   "sightings": 80920,
+   "regions": {
+    "Florida": 7329,
+    "Georgia": 2520
+   },
    "description": "Eight barking hoots: who cooks for you, who cooks for you all?",
    "aliases": []
   },
@@ -315,6 +488,13 @@
    "scientificName": "Columba livia",
    "group": "hooters",
    "isFamiliar": false,
+   "sightings": 188508,
+   "regions": {
+    "Nevada": 1843,
+    "Hawaii": 3029,
+    "Florida": 7393,
+    "Georgia": 1423
+   },
    "description": "A low, bubbling, rolling coo.",
    "aliases": [
     "pigeon",
@@ -328,6 +508,12 @@
    "scientificName": "Corvus brachyrhynchos",
    "group": "corvids",
    "isFamiliar": true,
+   "sightings": 175090,
+   "regions": {
+    "Nevada": 233,
+    "Florida": 3390,
+    "Georgia": 833
+   },
    "description": "Full, harsh caws, often in a steady series.",
    "aliases": []
   },
@@ -337,6 +523,11 @@
    "scientificName": "Corvus ossifragus",
    "group": "corvids",
    "isFamiliar": false,
+   "sightings": 12404,
+   "regions": {
+    "Florida": 5121,
+    "Georgia": 259
+   },
    "description": "A short, nasal caw, often doubled: uh-uh.",
    "aliases": []
   },
@@ -346,6 +537,10 @@
    "scientificName": "Corvus corax",
    "group": "corvids",
    "isFamiliar": false,
+   "sightings": 107006,
+   "regions": {
+    "Nevada": 1202
+   },
    "description": "A deep, hollow, croaking kraaa.",
    "aliases": []
   },
@@ -355,6 +550,11 @@
    "scientificName": "Cyanocitta cristata",
    "group": "corvids",
    "isFamiliar": true,
+   "sightings": 191285,
+   "regions": {
+    "Florida": 11059,
+    "Georgia": 2094
+   },
    "description": "A piercing, descending jay, jay, jay.",
    "aliases": [
     "bluejay"
@@ -366,6 +566,12 @@
    "scientificName": "Dryobates pubescens",
    "group": "woodpeckers",
    "isFamiliar": true,
+   "sightings": 200618,
+   "regions": {
+    "Nevada": 166,
+    "Florida": 7022,
+    "Georgia": 2586
+   },
    "description": "A soft pik, or a high whinny that drops in pitch.",
    "aliases": []
   },
@@ -375,6 +581,11 @@
    "scientificName": "Dryobates villosus",
    "group": "woodpeckers",
    "isFamiliar": false,
+   "sightings": 73050,
+   "regions": {
+    "Nevada": 214,
+    "Georgia": 237
+   },
    "description": "A sharp, strong peek, or a rattle that stays on one pitch.",
    "aliases": []
   },
@@ -384,6 +595,11 @@
    "scientificName": "Dryocopus pileatus",
    "group": "woodpeckers",
    "isFamiliar": true,
+   "sightings": 89483,
+   "regions": {
+    "Florida": 8583,
+    "Georgia": 1369
+   },
    "description": "Loud, wild, ringing laughter that rises and falls.",
    "aliases": []
   },
@@ -393,6 +609,12 @@
    "scientificName": "Colaptes auratus",
    "group": "woodpeckers",
    "isFamiliar": false,
+   "sightings": 164178,
+   "regions": {
+    "Nevada": 1208,
+    "Florida": 1317,
+    "Georgia": 716
+   },
    "description": "A long, even wick-wick-wick, or a single loud klee-yer.",
    "aliases": []
   },
@@ -402,6 +624,11 @@
    "scientificName": "Melanerpes carolinus",
    "group": "woodpeckers",
    "isFamiliar": false,
+   "sightings": 142438,
+   "regions": {
+    "Florida": 19611,
+    "Georgia": 2780
+   },
    "description": "A rolling, purring churr.",
    "aliases": []
   },
@@ -411,6 +638,12 @@
    "scientificName": "Buteo jamaicensis",
    "group": "raptors",
    "isFamiliar": true,
+   "sightings": 358121,
+   "regions": {
+    "Nevada": 2229,
+    "Florida": 3613,
+    "Georgia": 3240
+   },
    "description": "A hoarse, falling scream lasting two or three seconds.",
    "aliases": []
   },
@@ -420,6 +653,12 @@
    "scientificName": "Buteo lineatus",
    "group": "raptors",
    "isFamiliar": false,
+   "sightings": 177795,
+   "regions": {
+    "Nevada": 303,
+    "Florida": 30866,
+    "Georgia": 4728
+   },
    "description": "A clear, repeated kee-ah, falling each time.",
    "aliases": []
   },
@@ -429,6 +668,10 @@
    "scientificName": "Buteo platypterus",
    "group": "raptors",
    "isFamiliar": false,
+   "sightings": 29415,
+   "regions": {
+    "Georgia": 253
+   },
    "description": "One thin, high, piercing whistle held on a single pitch.",
    "aliases": []
   },
@@ -438,6 +681,12 @@
    "scientificName": "Pandion haliaetus",
    "group": "raptors",
    "isFamiliar": false,
+   "sightings": 184977,
+   "regions": {
+    "Nevada": 463,
+    "Florida": 28845,
+    "Georgia": 1655
+   },
    "description": "A string of short, sharp chirps, like a kettle starting to boil.",
    "aliases": []
   },
@@ -447,6 +696,12 @@
    "scientificName": "Haliaeetus leucocephalus",
    "group": "raptors",
    "isFamiliar": true,
+   "sightings": 231488,
+   "regions": {
+    "Nevada": 287,
+    "Florida": 11044,
+    "Georgia": 1081
+   },
    "description": "Surprisingly weak, high, chattering whistles.",
    "aliases": []
   },
@@ -456,6 +711,11 @@
    "scientificName": "Setophaga aestiva",
    "group": "warblers",
    "isFamiliar": false,
+   "sightings": 78267,
+   "regions": {
+    "Nevada": 287,
+    "Georgia": 153
+   },
    "description": "Bright and quick: sweet, sweet, sweet, I'm so sweet.",
    "aliases": [
     "northern yellow warbler"
@@ -467,6 +727,10 @@
    "scientificName": "Setophaga pensylvanica",
    "group": "warblers",
    "isFamiliar": false,
+   "sightings": 23871,
+   "regions": {
+    "Georgia": 207
+   },
    "description": "Ends with a strong flourish: pleased, pleased, pleased to MEETcha.",
    "aliases": []
   },
@@ -476,6 +740,11 @@
    "scientificName": "Setophaga ruticilla",
    "group": "warblers",
    "isFamiliar": false,
+   "sightings": 51801,
+   "regions": {
+    "Florida": 3826,
+    "Georgia": 486
+   },
    "description": "Short, thin notes that often end in a sharp downward sneeze.",
    "aliases": []
   },
@@ -485,6 +754,11 @@
    "scientificName": "Mniotilta varia",
    "group": "warblers",
    "isFamiliar": false,
+   "sightings": 49663,
+   "regions": {
+    "Florida": 5649,
+    "Georgia": 592
+   },
    "description": "Very high and squeaky, like a wheel turning: weesy, weesy, weesy.",
    "aliases": []
   },
@@ -494,6 +768,10 @@
    "scientificName": "Setophaga magnolia",
    "group": "warblers",
    "isFamiliar": false,
+   "sightings": 28987,
+   "regions": {
+    "Georgia": 329
+   },
    "description": "Short, sweet and soft: weety, weety, weeteo.",
    "aliases": []
   },
@@ -503,6 +781,11 @@
    "scientificName": "Sayornis phoebe",
    "group": "flycatchers",
    "isFamiliar": true,
+   "sightings": 121307,
+   "regions": {
+    "Florida": 8855,
+    "Georgia": 3934
+   },
    "description": "A raspy fee-bee, the second half rough or stuttered.",
    "aliases": []
   },
@@ -512,6 +795,10 @@
    "scientificName": "Contopus virens",
    "group": "flycatchers",
    "isFamiliar": false,
+   "sightings": 29504,
+   "regions": {
+    "Georgia": 543
+   },
    "description": "A slow, clear, sliding pee-a-wee.",
    "aliases": [
     "wood pewee"
@@ -523,6 +810,8 @@
    "scientificName": "Empidonax traillii",
    "group": "flycatchers",
    "isFamiliar": false,
+   "sightings": 7260,
+   "regions": {},
    "description": "A sneezy fitz-bew, with the stress at the front.",
    "aliases": []
   },
@@ -532,6 +821,8 @@
    "scientificName": "Empidonax alnorum",
    "group": "flycatchers",
    "isFamiliar": false,
+   "sightings": 2441,
+   "regions": {},
    "description": "A burry fee-BEE-o, with the stress in the middle.",
    "aliases": []
   },
@@ -541,6 +832,8 @@
    "scientificName": "Empidonax minimus",
    "group": "flycatchers",
    "isFamiliar": false,
+   "sightings": 10132,
+   "regions": {},
    "description": "A dry, snappy che-BEK, repeated quickly.",
    "aliases": []
   },
@@ -550,6 +843,8 @@
    "scientificName": "Poecile atricapillus",
    "group": "feeder",
    "isFamiliar": true,
+   "sightings": 155512,
+   "regions": {},
    "description": "A buzzy chick-a-dee-dee, or a clear two-note fee-bee.",
    "aliases": []
   },
@@ -559,6 +854,11 @@
    "scientificName": "Poecile carolinensis",
    "group": "feeder",
    "isFamiliar": false,
+   "sightings": 67186,
+   "regions": {
+    "Florida": 2996,
+    "Georgia": 2024
+   },
    "description": "A faster, higher chick-a-dee, or a four-note fee-bee fee-bay.",
    "aliases": []
   },
@@ -568,6 +868,11 @@
    "scientificName": "Baeolophus bicolor",
    "group": "feeder",
    "isFamiliar": false,
+   "sightings": 90129,
+   "regions": {
+    "Florida": 5581,
+    "Georgia": 2675
+   },
    "description": "A clear peter-peter-peter, or nasal scolding.",
    "aliases": []
   },
@@ -577,6 +882,11 @@
    "scientificName": "Sitta carolinensis",
    "group": "feeder",
    "isFamiliar": false,
+   "sightings": 114531,
+   "regions": {
+    "Nevada": 253,
+    "Georgia": 1403
+   },
    "description": "A low, nasal yank, yank.",
    "aliases": []
   },
@@ -586,6 +896,10 @@
    "scientificName": "Sitta canadensis",
    "group": "feeder",
    "isFamiliar": false,
+   "sightings": 54510,
+   "regions": {
+    "Nevada": 203
+   },
    "description": "A small tin horn: ank, ank, ank.",
    "aliases": []
   },
@@ -595,6 +909,12 @@
    "scientificName": "Branta canadensis",
    "group": "buglers",
    "isFamiliar": true,
+   "sightings": 419304,
+   "regions": {
+    "Nevada": 2708,
+    "Florida": 2184,
+    "Georgia": 4856
+   },
    "description": "A deep, two-part ha-ronk.",
    "aliases": [
     "canadian goose"
@@ -606,6 +926,10 @@
    "scientificName": "Anser caerulescens",
    "group": "buglers",
    "isFamiliar": false,
+   "sightings": 36704,
+   "regions": {
+    "Nevada": 334
+   },
    "description": "Higher, nasal, single-note honks from a noisy flock.",
    "aliases": []
   },
@@ -615,6 +939,10 @@
    "scientificName": "Cygnus columbianus",
    "group": "buglers",
    "isFamiliar": false,
+   "sightings": 16255,
+   "regions": {
+    "Nevada": 97
+   },
    "description": "Mellow, hooting, high-pitched woo-ho calls.",
    "aliases": []
   },
@@ -624,7 +952,1701 @@
    "scientificName": "Antigone canadensis",
    "group": "buglers",
    "isFamiliar": false,
+   "sightings": 84200,
+   "regions": {
+    "Nevada": 107,
+    "Florida": 19836,
+    "Georgia": 358
+   },
    "description": "A loud, rolling, wooden bugle that carries for miles.",
+   "aliases": []
+  },
+  {
+   "id": "mallard",
+   "name": "Mallard",
+   "scientificName": "Anas platyrhynchos",
+   "group": "ducks",
+   "isFamiliar": true,
+   "sightings": 557749,
+   "regions": {
+    "Nevada": 3504,
+    "Hawaii": 571,
+    "Florida": 8103,
+    "Georgia": 3523
+   },
+   "description": "The classic loud quack, often in a series that fades away.",
+   "aliases": []
+  },
+  {
+   "id": "great-tailed-grackle",
+   "name": "Great-tailed Grackle",
+   "scientificName": "Quiscalus mexicanus",
+   "group": "blackbirds",
+   "isFamiliar": false,
+   "sightings": 167525,
+   "regions": {
+    "Nevada": 3220
+   },
+   "description": "A wild mix of rattles, clacks and rising, sliding whistles.",
+   "aliases": []
+  },
+  {
+   "id": "american-coot",
+   "name": "American Coot",
+   "scientificName": "Fulica americana",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 160632,
+   "regions": {
+    "Nevada": 2688,
+    "Florida": 6728,
+    "Georgia": 476
+   },
+   "description": "Short, blunt grunts and clucks from the water.",
+   "aliases": [
+    "mud hen"
+   ]
+  },
+  {
+   "id": "white-crowned-sparrow",
+   "name": "White-crowned Sparrow",
+   "scientificName": "Zonotrichia leucophrys",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "sightings": 158326,
+   "regions": {
+    "Nevada": 2320
+   },
+   "description": "One or two clear whistles, then a jumble of buzzes and trills.",
+   "aliases": []
+  },
+  {
+   "id": "coopers-hawk",
+   "name": "Cooper's Hawk",
+   "scientificName": "Astur cooperii",
+   "group": "raptors",
+   "isFamiliar": false,
+   "sightings": 158476,
+   "regions": {
+    "Nevada": 1838,
+    "Florida": 3780,
+    "Georgia": 1112
+   },
+   "description": "A flat, fast cak-cak-cak.",
+   "aliases": []
+  },
+  {
+   "id": "yellow-rumped-warbler",
+   "name": "Yellow-rumped Warbler",
+   "scientificName": "Setophaga coronata",
+   "group": "trillers",
+   "isFamiliar": false,
+   "sightings": 242504,
+   "regions": {
+    "Nevada": 1798,
+    "Florida": 9202,
+    "Georgia": 2442
+   },
+   "description": "A soft, loose trill that rises or falls at the end, or a sharp check.",
+   "aliases": []
+  },
+  {
+   "id": "house-finch",
+   "name": "House Finch",
+   "scientificName": "Haemorhous mexicanus",
+   "group": "chirpers",
+   "isFamiliar": true,
+   "sightings": 328526,
+   "regions": {
+    "Nevada": 1720,
+    "Hawaii": 1903,
+    "Florida": 3282,
+    "Georgia": 2875
+   },
+   "description": "A quick, cheerful warble that often ends in a harsh, rising zree.",
+   "aliases": []
+  },
+  {
+   "id": "gambels-quail",
+   "name": "Gambel's Quail",
+   "scientificName": "Callipepla gambelii",
+   "group": "gamebirds",
+   "isFamiliar": false,
+   "sightings": 19517,
+   "regions": {
+    "Nevada": 1584
+   },
+   "description": "A nasal chi-CA-go-go, loudest on the second note.",
+   "aliases": []
+  },
+  {
+   "id": "black-crowned-night-heron",
+   "name": "Black-crowned Night Heron",
+   "scientificName": "Nycticorax nycticorax",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 120645,
+   "regions": {
+    "Nevada": 1505,
+    "Hawaii": 5492,
+    "Florida": 8301,
+    "Georgia": 388
+   },
+   "description": "A single, sudden, barking quock, often at night.",
+   "aliases": []
+  },
+  {
+   "id": "greater-roadrunner",
+   "name": "Greater Roadrunner",
+   "scientificName": "Geococcyx californianus",
+   "group": "hooters",
+   "isFamiliar": false,
+   "sightings": 44310,
+   "regions": {
+    "Nevada": 1463
+   },
+   "description": "A slow series of low, sad coos, each lower than the last.",
+   "aliases": [
+    "roadrunner"
+   ]
+  },
+  {
+   "id": "phainopepla",
+   "name": "Phainopepla",
+   "scientificName": "Phainopepla nitens",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "sightings": 22680,
+   "regions": {
+    "Nevada": 1455
+   },
+   "description": "A soft, low, rising whistle: wurp?",
+   "aliases": []
+  },
+  {
+   "id": "ruddy-duck",
+   "name": "Ruddy Duck",
+   "scientificName": "Oxyura jamaicensis",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 61605,
+   "regions": {
+    "Nevada": 1379,
+    "Georgia": 217
+   },
+   "description": "Usually silent. Courting males make a popping sound that ends in a low croak.",
+   "aliases": []
+  },
+  {
+   "id": "says-phoebe",
+   "name": "Say's Phoebe",
+   "scientificName": "Sayornis saya",
+   "group": "flycatchers",
+   "isFamiliar": false,
+   "sightings": 51623,
+   "regions": {
+    "Nevada": 1373
+   },
+   "description": "A low, sad, whistled pee-ur.",
+   "aliases": []
+  },
+  {
+   "id": "great-blue-heron",
+   "name": "Great Blue Heron",
+   "scientificName": "Ardea herodias",
+   "group": "herons",
+   "isFamiliar": true,
+   "sightings": 469059,
+   "regions": {
+    "Nevada": 1276,
+    "Florida": 44831,
+    "Georgia": 5118
+   },
+   "description": "A deep, harsh, drawn-out croak: fraaank.",
+   "aliases": []
+  },
+  {
+   "id": "house-sparrow",
+   "name": "House Sparrow",
+   "scientificName": "Passer domesticus",
+   "group": "chirpers",
+   "isFamiliar": true,
+   "sightings": 308780,
+   "regions": {
+    "Nevada": 1219,
+    "Hawaii": 4341,
+    "Florida": 6737,
+    "Georgia": 1368
+   },
+   "description": "Simple, steady chirps: cheep, chirrup, cheep.",
+   "aliases": [
+    "english sparrow"
+   ]
+  },
+  {
+   "id": "verdin",
+   "name": "Verdin",
+   "scientificName": "Auriparus flaviceps",
+   "group": "buzzers",
+   "isFamiliar": false,
+   "sightings": 20533,
+   "regions": {
+    "Nevada": 1189
+   },
+   "description": "Loud, sharp chips, or a few clear whistles on one pitch.",
+   "aliases": []
+  },
+  {
+   "id": "pied-billed-grebe",
+   "name": "Pied-billed Grebe",
+   "scientificName": "Podilymbus podiceps",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 96042,
+   "regions": {
+    "Nevada": 1114,
+    "Florida": 6767,
+    "Georgia": 650
+   },
+   "description": "A loud, hollow series of gulping notes: cow, cow, cow-uh.",
+   "aliases": []
+  },
+  {
+   "id": "lesser-goldfinch",
+   "name": "Lesser Goldfinch",
+   "scientificName": "Spinus psaltria",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 108548,
+   "regions": {
+    "Nevada": 1050
+   },
+   "description": "Sad, sliding tee-yee notes and a fast, jumbled song.",
+   "aliases": []
+  },
+  {
+   "id": "annas-hummingbird",
+   "name": "Anna's Hummingbird",
+   "scientificName": "Calypte anna",
+   "group": "buzzers",
+   "isFamiliar": false,
+   "sightings": 119954,
+   "regions": {
+    "Nevada": 1039
+   },
+   "description": "A long, scratchy, squeaky buzz, like a tiny rusty hinge.",
+   "aliases": []
+  },
+  {
+   "id": "double-crested-cormorant",
+   "name": "Double-crested Cormorant",
+   "scientificName": "Nannopterum auritum",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 209548,
+   "regions": {
+    "Nevada": 1021,
+    "Florida": 20233,
+    "Georgia": 1807
+   },
+   "description": "Mostly silent. Deep, pig-like grunts near the nest.",
+   "aliases": []
+  },
+  {
+   "id": "northern-shoveler",
+   "name": "Northern Shoveler",
+   "scientificName": "Spatula clypeata",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 93326,
+   "regions": {
+    "Nevada": 996,
+    "Florida": 1444,
+    "Georgia": 185
+   },
+   "description": "A low, hollow took-took from males. Females quack.",
+   "aliases": []
+  },
+  {
+   "id": "great-egret",
+   "name": "Great Egret",
+   "scientificName": "Ardea alba",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 287582,
+   "regions": {
+    "Nevada": 990,
+    "Florida": 40272,
+    "Georgia": 2871
+   },
+   "description": "A low, dry, rattling croak.",
+   "aliases": []
+  },
+  {
+   "id": "white-faced-ibis",
+   "name": "White-faced Ibis",
+   "scientificName": "Plegadis chihi",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 33898,
+   "regions": {
+    "Nevada": 966
+   },
+   "description": "Low, nasal, duck-like grunts.",
+   "aliases": []
+  },
+  {
+   "id": "black-phoebe",
+   "name": "Black Phoebe",
+   "scientificName": "Sayornis nigricans",
+   "group": "flycatchers",
+   "isFamiliar": false,
+   "sightings": 99021,
+   "regions": {
+    "Nevada": 965
+   },
+   "description": "Thin, high tee-hee, tee-hoo, one rising and one falling.",
+   "aliases": []
+  },
+  {
+   "id": "cinnamon-teal",
+   "name": "Cinnamon Teal",
+   "scientificName": "Spatula cyanoptera",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 30665,
+   "regions": {
+    "Nevada": 951
+   },
+   "description": "Males give a dry, rattling chatter. Females quack.",
+   "aliases": []
+  },
+  {
+   "id": "american-kestrel",
+   "name": "American Kestrel",
+   "scientificName": "Falco sparverius",
+   "group": "raptors",
+   "isFamiliar": false,
+   "sightings": 116605,
+   "regions": {
+    "Nevada": 880,
+    "Florida": 6179,
+    "Georgia": 435
+   },
+   "description": "A shrill, excited klee-klee-klee-klee.",
+   "aliases": [
+    "sparrow hawk"
+   ]
+  },
+  {
+   "id": "killdeer",
+   "name": "Killdeer",
+   "scientificName": "Charadrius vociferus",
+   "group": "shorebirds",
+   "isFamiliar": true,
+   "sightings": 150009,
+   "regions": {
+    "Nevada": 867,
+    "Florida": 4662,
+    "Georgia": 1312
+   },
+   "description": "A loud, piercing kill-DEER, over and over.",
+   "aliases": []
+  },
+  {
+   "id": "eared-grebe",
+   "name": "Eared Grebe",
+   "scientificName": "Podiceps nigricollis",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 24494,
+   "regions": {
+    "Nevada": 838
+   },
+   "description": "A thin, rising, squeaky whistle: ooo-eek.",
+   "aliases": [
+    "black necked grebe"
+   ]
+  },
+  {
+   "id": "stellers-jay",
+   "name": "Steller's Jay",
+   "scientificName": "Cyanocitta stelleri",
+   "group": "corvids",
+   "isFamiliar": false,
+   "sightings": 64009,
+   "regions": {
+    "Nevada": 828
+   },
+   "description": "A harsh, rapid shack-shack-shack.",
+   "aliases": []
+  },
+  {
+   "id": "ring-necked-duck",
+   "name": "Ring-necked Duck",
+   "scientificName": "Aythya collaris",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 74718,
+   "regions": {
+    "Nevada": 813,
+    "Florida": 2326,
+    "Georgia": 391
+   },
+   "description": "Females give a rough, purring growl. Males whistle softly.",
+   "aliases": []
+  },
+  {
+   "id": "woodhouses-scrub-jay",
+   "name": "Woodhouse's Scrub-Jay",
+   "scientificName": "Aphelocoma woodhouseii",
+   "group": "corvids",
+   "isFamiliar": false,
+   "sightings": 16459,
+   "regions": {
+    "Nevada": 801
+   },
+   "description": "A rough, rising, scolding shreeenk.",
+   "aliases": []
+  },
+  {
+   "id": "american-white-pelican",
+   "name": "American White Pelican",
+   "scientificName": "Pelecanus erythrorhynchos",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 88518,
+   "regions": {
+    "Nevada": 797,
+    "Florida": 4984,
+    "Georgia": 177
+   },
+   "description": "Almost always silent. Low grunts at the nest.",
+   "aliases": [
+    "white pelican"
+   ]
+  },
+  {
+   "id": "yellow-headed-blackbird",
+   "name": "Yellow-headed Blackbird",
+   "scientificName": "Xanthocephalus xanthocephalus",
+   "group": "blackbirds",
+   "isFamiliar": false,
+   "sightings": 26502,
+   "regions": {
+    "Nevada": 796
+   },
+   "description": "A few notes, then a long, harsh, strangled buzz like a rusty gate.",
+   "aliases": []
+  },
+  {
+   "id": "common-gallinule",
+   "name": "Common Gallinule",
+   "scientificName": "Gallinula galeata",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 67166,
+   "regions": {
+    "Nevada": 796,
+    "Hawaii": 1761,
+    "Florida": 24130,
+    "Georgia": 665
+   },
+   "description": "Whiny clucks and cackles that speed up, then slow down.",
+   "aliases": [
+    "common moorhen"
+   ]
+  },
+  {
+   "id": "common-merganser",
+   "name": "Common Merganser",
+   "scientificName": "Mergus merganser",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 82903,
+   "regions": {
+    "Nevada": 782
+   },
+   "description": "Rough, croaking karr notes, often given in flight.",
+   "aliases": [
+    "goosander"
+   ]
+  },
+  {
+   "id": "mountain-chickadee",
+   "name": "Mountain Chickadee",
+   "scientificName": "Poecile gambeli",
+   "group": "feeder",
+   "isFamiliar": false,
+   "sightings": 19457,
+   "regions": {
+    "Nevada": 774
+   },
+   "description": "A hoarse chick-a-dee-dee, or a clear, falling fee-bee-bee.",
+   "aliases": []
+  },
+  {
+   "id": "costas-hummingbird",
+   "name": "Costa's Hummingbird",
+   "scientificName": "Calypte costae",
+   "group": "buzzers",
+   "isFamiliar": false,
+   "sightings": 17888,
+   "regions": {
+    "Nevada": 769
+   },
+   "description": "A very high, thin whine that rises, then falls.",
+   "aliases": []
+  },
+  {
+   "id": "rock-wren",
+   "name": "Rock Wren",
+   "scientificName": "Salpinctes obsoletus",
+   "group": "mimics",
+   "isFamiliar": false,
+   "sightings": 20222,
+   "regions": {
+    "Nevada": 768
+   },
+   "description": "Trills and buzzy phrases, each repeated several times before the next.",
+   "aliases": []
+  },
+  {
+   "id": "red-winged-blackbird",
+   "name": "Red-winged Blackbird",
+   "scientificName": "Agelaius phoeniceus",
+   "group": "blackbirds",
+   "isFamiliar": true,
+   "sightings": 293002,
+   "regions": {
+    "Nevada": 768,
+    "Florida": 10057,
+    "Georgia": 1598
+   },
+   "description": "A gurgling conk-la-REE that ends in a trill.",
+   "aliases": []
+  },
+  {
+   "id": "turkey-vulture",
+   "name": "Turkey Vulture",
+   "scientificName": "Cathartes aura",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 250425,
+   "regions": {
+    "Nevada": 752,
+    "Florida": 13486,
+    "Georgia": 2315
+   },
+   "description": "It has no voice box for singing, so it only hisses and grunts.",
+   "aliases": []
+  },
+  {
+   "id": "red-crested-cardinal",
+   "name": "Red-crested Cardinal",
+   "scientificName": "Paroaria coronata",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 10359,
+   "regions": {
+    "Hawaii": 10347
+   },
+   "description": "Slow, sweet, two-note whistles, repeated steadily.",
+   "aliases": []
+  },
+  {
+   "id": "zebra-dove",
+   "name": "Zebra Dove",
+   "scientificName": "Geopelia striata",
+   "group": "hooters",
+   "isFamiliar": false,
+   "sightings": 9942,
+   "regions": {
+    "Hawaii": 9942
+   },
+   "description": "A soft, fast, high string of short coos.",
+   "aliases": []
+  },
+  {
+   "id": "common-myna",
+   "name": "Common Myna",
+   "scientificName": "Acridotheres tristis",
+   "group": "mimics",
+   "isFamiliar": false,
+   "sightings": 10433,
+   "regions": {
+    "Hawaii": 8747,
+    "Florida": 1676
+   },
+   "description": "A noisy mix of gurgles, squawks, clicks and whistles.",
+   "aliases": [
+    "indian myna"
+   ]
+  },
+  {
+   "id": "pacific-golden-plover",
+   "name": "Pacific Golden-Plover",
+   "scientificName": "Pluvialis fulva",
+   "group": "shorebirds",
+   "isFamiliar": false,
+   "sightings": 9388,
+   "regions": {
+    "Hawaii": 8181
+   },
+   "description": "A quick, clear, whistled chu-EET.",
+   "aliases": [
+    "kolea"
+   ]
+  },
+  {
+   "id": "western-cattle-egret",
+   "name": "Western Cattle-Egret",
+   "scientificName": "Ardea ibis",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 51664,
+   "regions": {
+    "Hawaii": 7102,
+    "Florida": 9001,
+    "Georgia": 459
+   },
+   "description": "Short, low croaks: rick-rack.",
+   "aliases": [
+    "cattle egret"
+   ]
+  },
+  {
+   "id": "red-junglefowl",
+   "name": "Red Junglefowl",
+   "scientificName": "Gallus gallus",
+   "group": "gamebirds",
+   "isFamiliar": true,
+   "sightings": 18085,
+   "regions": {
+    "Hawaii": 6779,
+    "Florida": 4292
+   },
+   "description": "The familiar rooster crow: cock-a-doodle-doo.",
+   "aliases": [
+    "rooster",
+    "chicken",
+    "feral chicken"
+   ]
+  },
+  {
+   "id": "hawaiian-goose",
+   "name": "Hawaiian Goose",
+   "scientificName": "Branta sandvicensis",
+   "group": "buglers",
+   "isFamiliar": false,
+   "sightings": 5900,
+   "regions": {
+    "Hawaii": 5897
+   },
+   "description": "A soft, moaning nay-nay, which gave it its Hawaiian name.",
+   "aliases": [
+    "nene"
+   ]
+  },
+  {
+   "id": "saffron-finch",
+   "name": "Saffron Finch",
+   "scientificName": "Sicalis flaveola",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 6375,
+   "regions": {
+    "Hawaii": 5012
+   },
+   "description": "Sharp, bright chirps, repeated in a choppy song.",
+   "aliases": []
+  },
+  {
+   "id": "spotted-dove",
+   "name": "Spotted Dove",
+   "scientificName": "Spilopelia chinensis",
+   "group": "hooters",
+   "isFamiliar": false,
+   "sightings": 3989,
+   "regions": {
+    "Hawaii": 3871
+   },
+   "description": "A gentle coo-coo-CROO, with a rolling last note.",
+   "aliases": []
+  },
+  {
+   "id": "white-rumped-shama",
+   "name": "White-rumped Shama",
+   "scientificName": "Copsychus malabaricus",
+   "group": "mimics",
+   "isFamiliar": false,
+   "sightings": 3508,
+   "regions": {
+    "Hawaii": 3503
+   },
+   "description": "A rich, flowing song of flute-like phrases, with many borrowed sounds.",
+   "aliases": []
+  },
+  {
+   "id": "warbling-white-eye",
+   "name": "Warbling White-eye",
+   "scientificName": "Zosterops japonicus",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 3387,
+   "regions": {
+    "Hawaii": 3387
+   },
+   "description": "Thin, high tsee notes and a fast, wandering warble.",
+   "aliases": [
+    "japanese white eye",
+    "mejiro"
+   ]
+  },
+  {
+   "id": "java-sparrow",
+   "name": "Java Sparrow",
+   "scientificName": "Padda oryzivora",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 3384,
+   "regions": {
+    "Hawaii": 3373
+   },
+   "description": "Short, soft chups and a clucking, trilling song.",
+   "aliases": [
+    "java finch"
+   ]
+  },
+  {
+   "id": "black-necked-stilt",
+   "name": "Black-necked Stilt",
+   "scientificName": "Himantopus mexicanus",
+   "group": "shorebirds",
+   "isFamiliar": false,
+   "sightings": 76063,
+   "regions": {
+    "Nevada": 456,
+    "Hawaii": 3108,
+    "Florida": 3614
+   },
+   "description": "Sharp, yapping kek-kek-kek, like a small dog.",
+   "aliases": [
+    "hawaiian stilt"
+   ]
+  },
+  {
+   "id": "common-waxbill",
+   "name": "Common Waxbill",
+   "scientificName": "Estrilda astrild",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 3133,
+   "regions": {
+    "Hawaii": 2986
+   },
+   "description": "Thin, buzzy, nasal notes, often from a whole flock.",
+   "aliases": []
+  },
+  {
+   "id": "yellow-billed-cardinal",
+   "name": "Yellow-billed Cardinal",
+   "scientificName": "Paroaria capitata",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 2860,
+   "regions": {
+    "Hawaii": 2858
+   },
+   "description": "Short, sweet, whistled phrases, repeated.",
+   "aliases": []
+  },
+  {
+   "id": "red-vented-bulbul",
+   "name": "Red-vented Bulbul",
+   "scientificName": "Pycnonotus cafer",
+   "group": "carolers",
+   "isFamiliar": false,
+   "sightings": 3259,
+   "regions": {
+    "Hawaii": 2796
+   },
+   "description": "Cheerful, low, chattering phrases: be-care-ful.",
+   "aliases": []
+  },
+  {
+   "id": "apapane",
+   "name": "ʻApapane",
+   "scientificName": "Himatione sanguinea",
+   "group": "mimics",
+   "isFamiliar": false,
+   "sightings": 2540,
+   "regions": {
+    "Hawaii": 2540
+   },
+   "description": "A changing mix of squeaks, whistles, clicks and trills.",
+   "aliases": []
+  },
+  {
+   "id": "wandering-tattler",
+   "name": "Wandering Tattler",
+   "scientificName": "Tringa incana",
+   "group": "shorebirds",
+   "isFamiliar": false,
+   "sightings": 4621,
+   "regions": {
+    "Hawaii": 2129
+   },
+   "description": "A rapid run of clear, ringing whistles on one pitch.",
+   "aliases": [
+    "ulili"
+   ]
+  },
+  {
+   "id": "laysan-albatross",
+   "name": "Laysan Albatross",
+   "scientificName": "Phoebastria immutabilis",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 2325,
+   "regions": {
+    "Hawaii": 2124
+   },
+   "description": "Whines, moos and bill clapping during its courtship dance.",
+   "aliases": []
+  },
+  {
+   "id": "hawaiian-coot",
+   "name": "Hawaiian Coot",
+   "scientificName": "Fulica alai",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 2110,
+   "regions": {
+    "Hawaii": 2110
+   },
+   "description": "Short, sharp clucks and creaks from the water.",
+   "aliases": []
+  },
+  {
+   "id": "red-footed-booby",
+   "name": "Red-footed Booby",
+   "scientificName": "Sula sula",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 3256,
+   "regions": {
+    "Hawaii": 2073
+   },
+   "description": "Harsh, guttural, rattling squawks.",
+   "aliases": []
+  },
+  {
+   "id": "gray-francolin",
+   "name": "Gray Francolin",
+   "scientificName": "Ortygornis pondicerianus",
+   "group": "gamebirds",
+   "isFamiliar": false,
+   "sightings": 1930,
+   "regions": {
+    "Hawaii": 1930
+   },
+   "description": "A loud, ringing ka-tee-tar, over and over.",
+   "aliases": []
+  },
+  {
+   "id": "blue-billed-white-tern",
+   "name": "Blue-billed White-Tern",
+   "scientificName": "Gygis candida",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 1959,
+   "regions": {
+    "Hawaii": 1915
+   },
+   "description": "Low, buzzy, guttural chatter.",
+   "aliases": [
+    "white tern",
+    "fairy tern",
+    "manu o ku"
+   ]
+  },
+  {
+   "id": "wedge-tailed-shearwater",
+   "name": "Wedge-tailed Shearwater",
+   "scientificName": "Ardenna pacifica",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 2268,
+   "regions": {
+    "Hawaii": 1876
+   },
+   "description": "Eerie, rising and falling moans at night, like a ghost or a crying baby.",
+   "aliases": []
+  },
+  {
+   "id": "kalij-pheasant",
+   "name": "Kalij Pheasant",
+   "scientificName": "Lophura leucomelanos",
+   "group": "gamebirds",
+   "isFamiliar": false,
+   "sightings": 1755,
+   "regions": {
+    "Hawaii": 1754
+   },
+   "description": "Low clucks and sharp, squealing alarm notes.",
+   "aliases": []
+  },
+  {
+   "id": "ruddy-turnstone",
+   "name": "Ruddy Turnstone",
+   "scientificName": "Arenaria interpres",
+   "group": "shorebirds",
+   "isFamiliar": false,
+   "sightings": 39580,
+   "regions": {
+    "Hawaii": 1686,
+    "Florida": 10663,
+    "Georgia": 322
+   },
+   "description": "A fast, low, chuckling rattle.",
+   "aliases": []
+  },
+  {
+   "id": "iiwi",
+   "name": "ʻIʻiwi",
+   "scientificName": "Drepanis coccinea",
+   "group": "mimics",
+   "isFamiliar": false,
+   "sightings": 1627,
+   "regions": {
+    "Hawaii": 1627
+   },
+   "description": "Creaky, rusty squeaks and odd whistles, like a squeaky hinge.",
+   "aliases": []
+  },
+  {
+   "id": "great-frigatebird",
+   "name": "Great Frigatebird",
+   "scientificName": "Fregata minor",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 1674,
+   "regions": {
+    "Hawaii": 1626
+   },
+   "description": "Silent at sea. Rattles, warbles and claps its bill at the nest.",
+   "aliases": []
+  },
+  {
+   "id": "hawaii-amakihi",
+   "name": "Hawaiʻi ʻAmakihi",
+   "scientificName": "Chlorodrepanis virens",
+   "group": "trillers",
+   "isFamiliar": false,
+   "sightings": 1613,
+   "regions": {
+    "Hawaii": 1613
+   },
+   "description": "A short, simple trill, often louder in the middle.",
+   "aliases": []
+  },
+  {
+   "id": "yellow-fronted-canary",
+   "name": "Yellow-fronted Canary",
+   "scientificName": "Crithagra mozambica",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 1582,
+   "regions": {
+    "Hawaii": 1554
+   },
+   "description": "Short, bright, warbled phrases, quickly repeated.",
+   "aliases": []
+  },
+  {
+   "id": "rose-ringed-parakeet",
+   "name": "Rose-ringed Parakeet",
+   "scientificName": "Psittacula krameri",
+   "group": "corvids",
+   "isFamiliar": false,
+   "sightings": 1950,
+   "regions": {
+    "Hawaii": 1448
+   },
+   "description": "A loud, shrill, squawking kee-ak.",
+   "aliases": [
+    "ring necked parakeet"
+   ]
+  },
+  {
+   "id": "muscovy-duck",
+   "name": "Muscovy Duck",
+   "scientificName": "Cairina moschata",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 62840,
+   "regions": {
+    "Nevada": 146,
+    "Hawaii": 1265,
+    "Florida": 21850,
+    "Georgia": 1586
+   },
+   "description": "Mostly quiet. Males hiss, and females give a soft quack.",
+   "aliases": []
+  },
+  {
+   "id": "chestnut-munia",
+   "name": "Chestnut Munia",
+   "scientificName": "Lonchura atricapilla",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 1138,
+   "regions": {
+    "Hawaii": 1131
+   },
+   "description": "Thin, reedy peet calls, often from a flock.",
+   "aliases": [
+    "black headed munia"
+   ]
+  },
+  {
+   "id": "red-billed-leiothrix",
+   "name": "Red-billed Leiothrix",
+   "scientificName": "Leiothrix lutea",
+   "group": "carolers",
+   "isFamiliar": false,
+   "sightings": 1123,
+   "regions": {
+    "Hawaii": 1123
+   },
+   "description": "A rich, fast, robin-like warble.",
+   "aliases": []
+  },
+  {
+   "id": "white-tailed-tropicbird",
+   "name": "White-tailed Tropicbird",
+   "scientificName": "Phaethon lepturus",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 1532,
+   "regions": {
+    "Hawaii": 1009
+   },
+   "description": "Fast, harsh, grating notes in flight.",
+   "aliases": []
+  },
+  {
+   "id": "red-tailed-tropicbird",
+   "name": "Red-tailed Tropicbird",
+   "scientificName": "Phaethon rubricauda",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 988,
+   "regions": {
+    "Hawaii": 975
+   },
+   "description": "Loud, harsh, barking squawks.",
+   "aliases": []
+  },
+  {
+   "id": "scaly-breasted-munia",
+   "name": "Scaly-breasted Munia",
+   "scientificName": "Lonchura punctulata",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 11688,
+   "regions": {
+    "Hawaii": 974
+   },
+   "description": "Soft, high kitty-kitty calls. The song is almost too quiet to hear.",
+   "aliases": [
+    "nutmeg mannikin",
+    "spice finch"
+   ]
+  },
+  {
+   "id": "chukar",
+   "name": "Chukar",
+   "scientificName": "Alectoris chukar",
+   "group": "gamebirds",
+   "isFamiliar": false,
+   "sightings": 5093,
+   "regions": {
+    "Nevada": 262,
+    "Hawaii": 959
+   },
+   "description": "A clucking chuk-chuk-chuk that builds to chukar, chukar.",
+   "aliases": [
+    "chukar partridge"
+   ]
+  },
+  {
+   "id": "red-whiskered-bulbul",
+   "name": "Red-whiskered Bulbul",
+   "scientificName": "Pycnonotus jocosus",
+   "group": "carolers",
+   "isFamiliar": false,
+   "sightings": 3717,
+   "regions": {
+    "Hawaii": 767
+   },
+   "description": "Lively, musical, whistled phrases: pleased to MEET you.",
+   "aliases": []
+  },
+  {
+   "id": "indian-peafowl",
+   "name": "Indian Peafowl",
+   "scientificName": "Pavo cristatus",
+   "group": "gamebirds",
+   "isFamiliar": true,
+   "sightings": 15268,
+   "regions": {
+    "Nevada": 161,
+    "Hawaii": 722,
+    "Florida": 4621
+   },
+   "description": "A loud, wailing cry, like someone shouting for help.",
+   "aliases": [
+    "peacock",
+    "peafowl"
+   ]
+  },
+  {
+   "id": "erckels-spurfowl",
+   "name": "Erckel's Spurfowl",
+   "scientificName": "Pternistis erckelii",
+   "group": "gamebirds",
+   "isFamiliar": false,
+   "sightings": 707,
+   "regions": {
+    "Hawaii": 707
+   },
+   "description": "A loud, harsh cackle that speeds up and drops in pitch.",
+   "aliases": [
+    "erckels francolin"
+   ]
+  },
+  {
+   "id": "brown-booby",
+   "name": "Brown Booby",
+   "scientificName": "Sula leucogaster",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 3689,
+   "regions": {
+    "Hawaii": 697
+   },
+   "description": "Males give a high whistle or hiss. Females honk harshly.",
+   "aliases": []
+  },
+  {
+   "id": "african-silverbill",
+   "name": "African Silverbill",
+   "scientificName": "Euodice cantans",
+   "group": "chirpers",
+   "isFamiliar": false,
+   "sightings": 658,
+   "regions": {
+    "Hawaii": 658
+   },
+   "description": "Tiny, tinkling trills and soft chips.",
+   "aliases": [
+    "warbling silverbill"
+   ]
+  },
+  {
+   "id": "hawaiian-hawk",
+   "name": "Hawaiian Hawk",
+   "scientificName": "Buteo solitarius",
+   "group": "raptors",
+   "isFamiliar": false,
+   "sightings": 653,
+   "regions": {
+    "Hawaii": 653
+   },
+   "description": "A shrill, high eee-oh, which gave it its Hawaiian name, io.",
+   "aliases": [
+    "io"
+   ]
+  },
+  {
+   "id": "white-ibis",
+   "name": "White Ibis",
+   "scientificName": "Eudocimus albus",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 101574,
+   "regions": {
+    "Florida": 54377,
+    "Georgia": 1282
+   },
+   "description": "Low, nasal, grunting honks.",
+   "aliases": [
+    "american white ibis"
+   ]
+  },
+  {
+   "id": "anhinga",
+   "name": "Anhinga",
+   "scientificName": "Anhinga anhinga",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 65685,
+   "regions": {
+    "Florida": 41377,
+    "Georgia": 1505
+   },
+   "description": "Fast, dry clicks and croaks, a bit like an old sewing machine.",
+   "aliases": [
+    "snakebird"
+   ]
+  },
+  {
+   "id": "little-blue-heron",
+   "name": "Little Blue Heron",
+   "scientificName": "Egretta caerulea",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 76634,
+   "regions": {
+    "Florida": 31191,
+    "Georgia": 1222
+   },
+   "description": "Rough, nasal croaks and squawks.",
+   "aliases": []
+  },
+  {
+   "id": "boat-tailed-grackle",
+   "name": "Boat-tailed Grackle",
+   "scientificName": "Quiscalus major",
+   "group": "blackbirds",
+   "isFamiliar": false,
+   "sightings": 39831,
+   "regions": {
+    "Florida": 27790,
+    "Georgia": 1710
+   },
+   "description": "Harsh jeeb-jeeb-jeeb notes, with rattles and whistles.",
+   "aliases": []
+  },
+  {
+   "id": "tricolored-heron",
+   "name": "Tricolored Heron",
+   "scientificName": "Egretta tricolor",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 60550,
+   "regions": {
+    "Florida": 26842,
+    "Georgia": 683
+   },
+   "description": "Nasal, drawn-out croaks.",
+   "aliases": [
+    "louisiana heron"
+   ]
+  },
+  {
+   "id": "laughing-gull",
+   "name": "Laughing Gull",
+   "scientificName": "Leucophaeus atricilla",
+   "group": "seabirds",
+   "isFamiliar": true,
+   "sightings": 97722,
+   "regions": {
+    "Florida": 24018,
+    "Georgia": 1376
+   },
+   "description": "A loud, nasal laugh: ha, ha, ha, haah, haah.",
+   "aliases": []
+  },
+  {
+   "id": "brown-pelican",
+   "name": "Brown Pelican",
+   "scientificName": "Pelecanus occidentalis",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 143286,
+   "regions": {
+    "Florida": 23258,
+    "Georgia": 1182
+   },
+   "description": "Adults are almost always silent. Chicks in the nest are noisy.",
+   "aliases": []
+  },
+  {
+   "id": "snowy-egret",
+   "name": "Snowy Egret",
+   "scientificName": "Egretta thula",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 163426,
+   "regions": {
+    "Nevada": 613,
+    "Florida": 21228,
+    "Georgia": 919
+   },
+   "description": "A harsh, raspy, nasal squawk.",
+   "aliases": []
+  },
+  {
+   "id": "palm-warbler",
+   "name": "Palm Warbler",
+   "scientificName": "Setophaga palmarum",
+   "group": "trillers",
+   "isFamiliar": false,
+   "sightings": 57426,
+   "regions": {
+    "Florida": 21068,
+    "Georgia": 1163
+   },
+   "description": "A weak, buzzy, uneven trill.",
+   "aliases": []
+  },
+  {
+   "id": "wood-stork",
+   "name": "Wood Stork",
+   "scientificName": "Mycteria americana",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 34405,
+   "regions": {
+    "Florida": 19380,
+    "Georgia": 1139
+   },
+   "description": "Adults only hiss and clap their bills. Chicks make a loud, nasal racket.",
+   "aliases": []
+  },
+  {
+   "id": "green-heron",
+   "name": "Green Heron",
+   "scientificName": "Butorides virescens",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 137386,
+   "regions": {
+    "Nevada": 366,
+    "Florida": 18812,
+    "Georgia": 1297
+   },
+   "description": "A sharp, explosive skeow.",
+   "aliases": []
+  },
+  {
+   "id": "limpkin",
+   "name": "Limpkin",
+   "scientificName": "Aramus guarauna",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 22634,
+   "regions": {
+    "Florida": 14824,
+    "Georgia": 290
+   },
+   "description": "A loud, wild, wailing scream, mostly at night.",
+   "aliases": []
+  },
+  {
+   "id": "roseate-spoonbill",
+   "name": "Roseate Spoonbill",
+   "scientificName": "Platalea ajaja",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 35072,
+   "regions": {
+    "Florida": 13247,
+    "Georgia": 635
+   },
+   "description": "Low grunts and clucks, mostly at the nest.",
+   "aliases": []
+  },
+  {
+   "id": "sanderling",
+   "name": "Sanderling",
+   "scientificName": "Calidris alba",
+   "group": "shorebirds",
+   "isFamiliar": false,
+   "sightings": 63781,
+   "regions": {
+    "Hawaii": 455,
+    "Florida": 12798,
+    "Georgia": 696
+   },
+   "description": "A short, sharp, squeaky kip or twick.",
+   "aliases": []
+  },
+  {
+   "id": "willet",
+   "name": "Willet",
+   "scientificName": "Tringa semipalmata",
+   "group": "shorebirds",
+   "isFamiliar": false,
+   "sightings": 81637,
+   "regions": {
+    "Florida": 12663,
+    "Georgia": 557
+   },
+   "description": "A loud, ringing pill-will-WILLET.",
+   "aliases": []
+  },
+  {
+   "id": "yellow-crowned-night-heron",
+   "name": "Yellow-crowned Night Heron",
+   "scientificName": "Nyctanassa violacea",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 82498,
+   "regions": {
+    "Florida": 12546,
+    "Georgia": 819
+   },
+   "description": "A barking quawk, higher than its black-crowned cousin.",
+   "aliases": []
+  },
+  {
+   "id": "black-vulture",
+   "name": "Black Vulture",
+   "scientificName": "Coragyps atratus",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 102186,
+   "regions": {
+    "Florida": 12261,
+    "Georgia": 2150
+   },
+   "description": "It cannot sing. It only hisses and grunts.",
+   "aliases": []
+  },
+  {
+   "id": "royal-tern",
+   "name": "Royal Tern",
+   "scientificName": "Thalasseus maximus",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 43910,
+   "regions": {
+    "Florida": 11852,
+    "Georgia": 737
+   },
+   "description": "A loud, rolling, throaty keer-reet.",
+   "aliases": []
+  },
+  {
+   "id": "black-bellied-whistling-duck",
+   "name": "Black-bellied Whistling-Duck",
+   "scientificName": "Dendrocygna autumnalis",
+   "group": "ducks",
+   "isFamiliar": false,
+   "sightings": 52207,
+   "regions": {
+    "Florida": 9684,
+    "Georgia": 461
+   },
+   "description": "High, wheezy, excited whistles: pe-che-che-nee.",
+   "aliases": []
+  },
+  {
+   "id": "loggerhead-shrike",
+   "name": "Loggerhead Shrike",
+   "scientificName": "Lanius ludovicianus",
+   "group": "corvids",
+   "isFamiliar": false,
+   "sightings": 47251,
+   "regions": {
+    "Nevada": 626,
+    "Florida": 8459,
+    "Georgia": 413
+   },
+   "description": "Harsh scolding notes, or short, repeated squeaks and trills.",
+   "aliases": []
+  },
+  {
+   "id": "purple-gallinule",
+   "name": "Purple Gallinule",
+   "scientificName": "Porphyrio martinica",
+   "group": "marsh",
+   "isFamiliar": false,
+   "sightings": 16677,
+   "regions": {
+    "Florida": 8360
+   },
+   "description": "Hen-like cackles, clucks and sharp kek notes.",
+   "aliases": []
+  },
+  {
+   "id": "blue-gray-gnatcatcher",
+   "name": "Blue-gray Gnatcatcher",
+   "scientificName": "Polioptila caerulea",
+   "group": "buzzers",
+   "isFamiliar": false,
+   "sightings": 59997,
+   "regions": {
+    "Nevada": 169,
+    "Florida": 7947,
+    "Georgia": 782
+   },
+   "description": "A thin, wheezy, whining spee.",
+   "aliases": []
+  },
+  {
+   "id": "ring-billed-gull",
+   "name": "Ring-billed Gull",
+   "scientificName": "Larus delawarensis",
+   "group": "seabirds",
+   "isFamiliar": false,
+   "sightings": 166174,
+   "regions": {
+    "Nevada": 500,
+    "Florida": 7875,
+    "Georgia": 812
+   },
+   "description": "High, squealing, laughing kyow notes.",
+   "aliases": []
+  },
+  {
+   "id": "glossy-ibis",
+   "name": "Glossy Ibis",
+   "scientificName": "Plegadis falcinellus",
+   "group": "herons",
+   "isFamiliar": false,
+   "sightings": 13711,
+   "regions": {
+    "Florida": 7330
+   },
+   "description": "Low, nasal, sheep-like grunts.",
+   "aliases": []
+  },
+  {
+   "id": "eastern-bluebird",
+   "name": "Eastern Bluebird",
+   "scientificName": "Sialia sialis",
+   "group": "carolers",
+   "isFamiliar": true,
+   "sightings": 154350,
+   "regions": {
+    "Florida": 6985,
+    "Georgia": 4589
+   },
+   "description": "Soft, low, gentle warbles: chur-lee, chur-lee.",
+   "aliases": []
+  },
+  {
+   "id": "eastern-towhee",
+   "name": "Eastern Towhee",
+   "scientificName": "Pipilo erythrophthalmus",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "sightings": 43092,
+   "regions": {
+    "Florida": 2646,
+    "Georgia": 2416
+   },
+   "description": "Drink-your-TEEEA, with a trill at the end.",
+   "aliases": [
+    "rufous sided towhee"
+   ]
+  },
+  {
+   "id": "ruby-throated-hummingbird",
+   "name": "Ruby-throated Hummingbird",
+   "scientificName": "Archilochus colubris",
+   "group": "buzzers",
+   "isFamiliar": false,
+   "sightings": 90962,
+   "regions": {
+    "Florida": 4193,
+    "Georgia": 2133
+   },
+   "description": "Fast, squeaky chips, with a hum from its wings.",
+   "aliases": []
+  },
+  {
+   "id": "american-goldfinch",
+   "name": "American Goldfinch",
+   "scientificName": "Spinus tristis",
+   "group": "chirpers",
+   "isFamiliar": true,
+   "sightings": 186905,
+   "regions": {
+    "Nevada": 92,
+    "Georgia": 1956
+   },
+   "description": "A bouncy po-ta-to-chip in flight, and a long, twittering song.",
+   "aliases": []
+  },
+  {
+   "id": "song-sparrow",
+   "name": "Song Sparrow",
+   "scientificName": "Melospiza melodia",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "sightings": 261104,
+   "regions": {
+    "Nevada": 482,
+    "Georgia": 1954
+   },
+   "description": "Two or three clear notes, then a buzzy, tumbling jumble.",
+   "aliases": []
+  },
+  {
+   "id": "ruby-crowned-kinglet",
+   "name": "Ruby-crowned Kinglet",
+   "scientificName": "Corthylio calendula",
+   "group": "warblers",
+   "isFamiliar": false,
+   "sightings": 96892,
+   "regions": {
+    "Nevada": 710,
+    "Florida": 1895,
+    "Georgia": 1448
+   },
+   "description": "Starts very high and thin, then bursts into a loud, rolling warble.",
+   "aliases": []
+  },
+  {
+   "id": "brown-headed-nuthatch",
+   "name": "Brown-headed Nuthatch",
+   "scientificName": "Sitta pusilla",
+   "group": "feeder",
+   "isFamiliar": false,
+   "sightings": 10738,
+   "regions": {
+    "Florida": 1251,
+    "Georgia": 1327
+   },
+   "description": "A squeaky rubber duck.",
+   "aliases": []
+  },
+  {
+   "id": "wild-turkey",
+   "name": "Wild Turkey",
+   "scientificName": "Meleagris gallopavo",
+   "group": "gamebirds",
+   "isFamiliar": true,
+   "sightings": 192473,
+   "regions": {
+    "Nevada": 302,
+    "Hawaii": 429,
+    "Florida": 5869,
+    "Georgia": 1253
+   },
+   "description": "The famous rolling gobble, or a sharp yelp.",
+   "aliases": [
+    "turkey"
+   ]
+  },
+  {
+   "id": "red-headed-woodpecker",
+   "name": "Red-headed Woodpecker",
+   "scientificName": "Melanerpes erythrocephalus",
+   "group": "woodpeckers",
+   "isFamiliar": false,
+   "sightings": 35347,
+   "regions": {
+    "Florida": 2344,
+    "Georgia": 1211
+   },
+   "description": "A harsh, wheezy, rising queer, or a dry rattle.",
    "aliases": []
   }
  ]

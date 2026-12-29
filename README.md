@@ -32,8 +32,18 @@ only in the browser you play in.
 - Add or remove a bird: edit `web/birds.json`. A new bird also needs an MP3 in
   `web/sounds` and an entry in `web/recordings.json`. A group needs at least
   four birds with recordings to appear on Hard.
+- Change a bird's place in the "Common" sort: edit its `sightings`. These are
+  research-grade iNaturalist reports in North America and Hawaii, as of
+  December 2026.
+- Add a region: add its name to `REGIONS` in `web/quiz.js` and to the `regions` of
+  its birds.
+- Change which states a bird is found in: edit its `regions`. The number is how
+  many sightings that state has. A state is listed when the bird has at least 2%
+  as many sightings as the most reported bird there.
 - Move a bird to another sound-alike group: change its `group`.
-- Put a bird on Easy: set `isFamiliar` to `true`.
+- Mark a bird as well-known: set `isFamiliar` to `true`. The "Well-known" button
+  ticks these birds, and Easy uses them as the wrong choices.
+- Change when a bird counts as tricky or known: edit `pile` in `web/quiz.js`.
 
 After a change, run `node tools/test.mjs` (needs https://nodejs.org).
 
