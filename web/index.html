@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bird call quiz</title>
+<title>birdEAR</title>
 <meta name="claude:search" content="A bird call quiz game. It plays a recording of a bird and you name it, from four choices or by typing. Easy, medium and hard levels change how alike the choices sound. An illustrated songbird on a branch at dawn sings when tapped. Birding by ear, birdsong trainer.">
-<meta name="apple-mobile-web-app-title" content="Bird Quiz">
+<meta name="apple-mobile-web-app-title" content="birdEAR">
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -57,7 +57,7 @@ input{width:100%;font-size:18px;padding:13px 16px;border-radius:16px;border:2px 
 </style>
 </head>
 <body>
-<div id="app"><div class="body"><h1>Bird call quiz</h1><p id="boot">Loading the birds</p></div></div>
+<div id="app"><div class="body"><h1>birdEAR</h1><p id="boot">Loading the birds</p></div></div>
 <script type="module">
 import { ROUND, LEVELS, makeQuiz, makeChecker, missWeight } from "./quiz.js";
 
@@ -226,7 +226,7 @@ const views = {
   home() {
     const best = progress.best[`${state.mode}-${state.level}`];
     return `<div class="scene">${SCENE}</div><div class="body">
-      <h1>Bird call quiz</h1>
+      <h1>birdEAR</h1>
       ${seg("level", "Difficulty", LEVELS.map((l) => [l, cap(l)]))}
       ${seg("mode", "How you answer", [["choice", "Four choices"], ["written", "Type it"]])}
       <p>${EXPLAIN[state.mode][state.level]} ${best === undefined ? "" : `<b>Your best is ${best} of ${ROUND}.</b>`}</p>

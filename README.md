@@ -1,4 +1,4 @@
-# Bird call quiz
+# birdEAR
 
 A web app that plays a bird call and asks which bird made it.
 
