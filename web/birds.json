@@ -1,0 +1,631 @@
+{
+ "groups": [
+  {
+   "id": "carolers",
+   "name": "Robin-like singers",
+   "texture": "song"
+  },
+  {
+   "id": "thrushes",
+   "name": "Flute-voiced thrushes",
+   "texture": "song"
+  },
+  {
+   "id": "mimics",
+   "name": "Mimics",
+   "texture": "song"
+  },
+  {
+   "id": "whistlers",
+   "name": "Clear whistlers",
+   "texture": "song"
+  },
+  {
+   "id": "trillers",
+   "name": "Trillers",
+   "texture": "trill"
+  },
+  {
+   "id": "hooters",
+   "name": "Owls and doves",
+   "texture": "hoot"
+  },
+  {
+   "id": "corvids",
+   "name": "Crows and jays",
+   "texture": "harsh"
+  },
+  {
+   "id": "woodpeckers",
+   "name": "Woodpeckers",
+   "texture": "rattle"
+  },
+  {
+   "id": "raptors",
+   "name": "Hawks and eagles",
+   "texture": "scream"
+  },
+  {
+   "id": "warblers",
+   "name": "High, thin warblers",
+   "texture": "thin"
+  },
+  {
+   "id": "flycatchers",
+   "name": "Flycatchers",
+   "texture": "burry"
+  },
+  {
+   "id": "feeder",
+   "name": "Chickadees and nuthatches",
+   "texture": "nasal"
+  },
+  {
+   "id": "buglers",
+   "name": "Geese, swans and cranes",
+   "texture": "honk"
+  }
+ ],
+ "birds": [
+  {
+   "id": "american-robin",
+   "name": "American Robin",
+   "scientificName": "Turdus migratorius",
+   "group": "carolers",
+   "isFamiliar": true,
+   "description": "Rich, rolling phrases: cheerily, cheer up, cheer up.",
+   "aliases": []
+  },
+  {
+   "id": "scarlet-tanager",
+   "name": "Scarlet Tanager",
+   "scientificName": "Piranga olivacea",
+   "group": "carolers",
+   "isFamiliar": false,
+   "description": "Like a robin with a sore throat: hoarse, burry phrases.",
+   "aliases": []
+  },
+  {
+   "id": "rose-breasted-grosbeak",
+   "name": "Rose-breasted Grosbeak",
+   "scientificName": "Pheucticus ludovicianus",
+   "group": "carolers",
+   "isFamiliar": false,
+   "description": "Like a robin that took singing lessons: sweeter, faster and smoother.",
+   "aliases": []
+  },
+  {
+   "id": "red-eyed-vireo",
+   "name": "Red-eyed Vireo",
+   "scientificName": "Vireo olivaceus",
+   "group": "carolers",
+   "isFamiliar": false,
+   "description": "Short phrases with a pause after each, repeated all day: here I am, where are you?",
+   "aliases": []
+  },
+  {
+   "id": "wood-thrush",
+   "name": "Wood Thrush",
+   "scientificName": "Hylocichla mustelina",
+   "group": "thrushes",
+   "isFamiliar": false,
+   "description": "A flute-like ee-oh-lay that ends in a shimmering trill.",
+   "aliases": []
+  },
+  {
+   "id": "hermit-thrush",
+   "name": "Hermit Thrush",
+   "scientificName": "Catharus guttatus",
+   "group": "thrushes",
+   "isFamiliar": false,
+   "description": "One long clear note, then a swirl of echoing flute notes.",
+   "aliases": []
+  },
+  {
+   "id": "veery",
+   "name": "Veery",
+   "scientificName": "Catharus fuscescens",
+   "group": "thrushes",
+   "isFamiliar": false,
+   "description": "A breathy spiral that rolls downward: veer, veer, veer.",
+   "aliases": []
+  },
+  {
+   "id": "swainsons-thrush",
+   "name": "Swainson's Thrush",
+   "scientificName": "Catharus ustulatus",
+   "group": "thrushes",
+   "isFamiliar": false,
+   "description": "Flute notes that spiral upward and thin out at the top.",
+   "aliases": []
+  },
+  {
+   "id": "northern-mockingbird",
+   "name": "Northern Mockingbird",
+   "scientificName": "Mimus polyglottos",
+   "group": "mimics",
+   "isFamiliar": true,
+   "description": "Copies other sounds and repeats each one three or more times.",
+   "aliases": []
+  },
+  {
+   "id": "brown-thrasher",
+   "name": "Brown Thrasher",
+   "scientificName": "Toxostoma rufum",
+   "group": "mimics",
+   "isFamiliar": false,
+   "description": "Copies and invents phrases, usually saying each one twice.",
+   "aliases": []
+  },
+  {
+   "id": "gray-catbird",
+   "name": "Gray Catbird",
+   "scientificName": "Dumetella carolinensis",
+   "group": "mimics",
+   "isFamiliar": false,
+   "description": "A squeaky jumble with little repetition, plus a cat-like mew.",
+   "aliases": []
+  },
+  {
+   "id": "european-starling",
+   "name": "European Starling",
+   "scientificName": "Sturnus vulgaris",
+   "group": "mimics",
+   "isFamiliar": false,
+   "description": "Wheezes, clicks, rattles and sliding wolf whistles run together.",
+   "aliases": [
+    "common starling"
+   ]
+  },
+  {
+   "id": "northern-cardinal",
+   "name": "Northern Cardinal",
+   "scientificName": "Cardinalis cardinalis",
+   "group": "whistlers",
+   "isFamiliar": true,
+   "description": "Loud slurred whistles: cheer, cheer, birdie, birdie, birdie.",
+   "aliases": [
+    "redbird"
+   ]
+  },
+  {
+   "id": "carolina-wren",
+   "name": "Carolina Wren",
+   "scientificName": "Thryothorus ludovicianus",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "description": "A loud, rolling three-part phrase: teakettle, teakettle, teakettle.",
+   "aliases": []
+  },
+  {
+   "id": "baltimore-oriole",
+   "name": "Baltimore Oriole",
+   "scientificName": "Icterus galbula",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "description": "Short, rich, flute-like whistles with uneven pauses.",
+   "aliases": []
+  },
+  {
+   "id": "eastern-meadowlark",
+   "name": "Eastern Meadowlark",
+   "scientificName": "Sturnella magna",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "description": "Thin, sad, sliding whistles: spring of the year.",
+   "aliases": []
+  },
+  {
+   "id": "white-throated-sparrow",
+   "name": "White-throated Sparrow",
+   "scientificName": "Zonotrichia albicollis",
+   "group": "whistlers",
+   "isFamiliar": false,
+   "description": "Pure, wavering whistles: old Sam Peabody, Peabody.",
+   "aliases": []
+  },
+  {
+   "id": "chipping-sparrow",
+   "name": "Chipping Sparrow",
+   "scientificName": "Spizella passerina",
+   "group": "trillers",
+   "isFamiliar": true,
+   "description": "A long, dry, even trill, like a sewing machine.",
+   "aliases": []
+  },
+  {
+   "id": "dark-eyed-junco",
+   "name": "Dark-eyed Junco",
+   "scientificName": "Junco hyemalis",
+   "group": "trillers",
+   "isFamiliar": false,
+   "description": "A short, ringing trill, more musical than a Chipping Sparrow.",
+   "aliases": [
+    "slate colored junco"
+   ]
+  },
+  {
+   "id": "pine-warbler",
+   "name": "Pine Warbler",
+   "scientificName": "Setophaga pinus",
+   "group": "trillers",
+   "isFamiliar": false,
+   "description": "A soft, sweet trill, often changing slightly in loudness.",
+   "aliases": []
+  },
+  {
+   "id": "worm-eating-warbler",
+   "name": "Worm-eating Warbler",
+   "scientificName": "Helmitheros vermivorum",
+   "group": "trillers",
+   "isFamiliar": false,
+   "description": "A fast, thin, insect-like buzz of a trill.",
+   "aliases": []
+  },
+  {
+   "id": "swamp-sparrow",
+   "name": "Swamp Sparrow",
+   "scientificName": "Melospiza georgiana",
+   "group": "trillers",
+   "isFamiliar": false,
+   "description": "A slow, sweet trill where you can hear each separate note.",
+   "aliases": []
+  },
+  {
+   "id": "mourning-dove",
+   "name": "Mourning Dove",
+   "scientificName": "Zenaida macroura",
+   "group": "hooters",
+   "isFamiliar": true,
+   "description": "A mournful coo-OO-oo, oo, oo, with a rise near the start.",
+   "aliases": []
+  },
+  {
+   "id": "eurasian-collared-dove",
+   "name": "Eurasian Collared-Dove",
+   "scientificName": "Streptopelia decaocto",
+   "group": "hooters",
+   "isFamiliar": false,
+   "description": "A steady three-part coo: coo-COO-cup, over and over.",
+   "aliases": [
+    "collared dove"
+   ]
+  },
+  {
+   "id": "great-horned-owl",
+   "name": "Great Horned Owl",
+   "scientificName": "Bubo virginianus",
+   "group": "hooters",
+   "isFamiliar": true,
+   "description": "Deep, soft, stuttering hoots: who's awake? me too.",
+   "aliases": []
+  },
+  {
+   "id": "barred-owl",
+   "name": "Barred Owl",
+   "scientificName": "Strix varia",
+   "group": "hooters",
+   "isFamiliar": true,
+   "description": "Eight barking hoots: who cooks for you, who cooks for you all?",
+   "aliases": []
+  },
+  {
+   "id": "rock-pigeon",
+   "name": "Rock Pigeon",
+   "scientificName": "Columba livia",
+   "group": "hooters",
+   "isFamiliar": false,
+   "description": "A low, bubbling, rolling coo.",
+   "aliases": [
+    "pigeon",
+    "rock dove",
+    "feral pigeon"
+   ]
+  },
+  {
+   "id": "american-crow",
+   "name": "American Crow",
+   "scientificName": "Corvus brachyrhynchos",
+   "group": "corvids",
+   "isFamiliar": true,
+   "description": "Full, harsh caws, often in a steady series.",
+   "aliases": []
+  },
+  {
+   "id": "fish-crow",
+   "name": "Fish Crow",
+   "scientificName": "Corvus ossifragus",
+   "group": "corvids",
+   "isFamiliar": false,
+   "description": "A short, nasal caw, often doubled: uh-uh.",
+   "aliases": []
+  },
+  {
+   "id": "common-raven",
+   "name": "Common Raven",
+   "scientificName": "Corvus corax",
+   "group": "corvids",
+   "isFamiliar": false,
+   "description": "A deep, hollow, croaking kraaa.",
+   "aliases": []
+  },
+  {
+   "id": "blue-jay",
+   "name": "Blue Jay",
+   "scientificName": "Cyanocitta cristata",
+   "group": "corvids",
+   "isFamiliar": true,
+   "description": "A piercing, descending jay, jay, jay.",
+   "aliases": [
+    "bluejay"
+   ]
+  },
+  {
+   "id": "downy-woodpecker",
+   "name": "Downy Woodpecker",
+   "scientificName": "Dryobates pubescens",
+   "group": "woodpeckers",
+   "isFamiliar": true,
+   "description": "A soft pik, or a high whinny that drops in pitch.",
+   "aliases": []
+  },
+  {
+   "id": "hairy-woodpecker",
+   "name": "Hairy Woodpecker",
+   "scientificName": "Dryobates villosus",
+   "group": "woodpeckers",
+   "isFamiliar": false,
+   "description": "A sharp, strong peek, or a rattle that stays on one pitch.",
+   "aliases": []
+  },
+  {
+   "id": "pileated-woodpecker",
+   "name": "Pileated Woodpecker",
+   "scientificName": "Dryocopus pileatus",
+   "group": "woodpeckers",
+   "isFamiliar": true,
+   "description": "Loud, wild, ringing laughter that rises and falls.",
+   "aliases": []
+  },
+  {
+   "id": "northern-flicker",
+   "name": "Northern Flicker",
+   "scientificName": "Colaptes auratus",
+   "group": "woodpeckers",
+   "isFamiliar": false,
+   "description": "A long, even wick-wick-wick, or a single loud klee-yer.",
+   "aliases": []
+  },
+  {
+   "id": "red-bellied-woodpecker",
+   "name": "Red-bellied Woodpecker",
+   "scientificName": "Melanerpes carolinus",
+   "group": "woodpeckers",
+   "isFamiliar": false,
+   "description": "A rolling, purring churr.",
+   "aliases": []
+  },
+  {
+   "id": "red-tailed-hawk",
+   "name": "Red-tailed Hawk",
+   "scientificName": "Buteo jamaicensis",
+   "group": "raptors",
+   "isFamiliar": true,
+   "description": "A hoarse, falling scream lasting two or three seconds.",
+   "aliases": []
+  },
+  {
+   "id": "red-shouldered-hawk",
+   "name": "Red-shouldered Hawk",
+   "scientificName": "Buteo lineatus",
+   "group": "raptors",
+   "isFamiliar": false,
+   "description": "A clear, repeated kee-ah, falling each time.",
+   "aliases": []
+  },
+  {
+   "id": "broad-winged-hawk",
+   "name": "Broad-winged Hawk",
+   "scientificName": "Buteo platypterus",
+   "group": "raptors",
+   "isFamiliar": false,
+   "description": "One thin, high, piercing whistle held on a single pitch.",
+   "aliases": []
+  },
+  {
+   "id": "osprey",
+   "name": "Osprey",
+   "scientificName": "Pandion haliaetus",
+   "group": "raptors",
+   "isFamiliar": false,
+   "description": "A string of short, sharp chirps, like a kettle starting to boil.",
+   "aliases": []
+  },
+  {
+   "id": "bald-eagle",
+   "name": "Bald Eagle",
+   "scientificName": "Haliaeetus leucocephalus",
+   "group": "raptors",
+   "isFamiliar": true,
+   "description": "Surprisingly weak, high, chattering whistles.",
+   "aliases": []
+  },
+  {
+   "id": "yellow-warbler",
+   "name": "Yellow Warbler",
+   "scientificName": "Setophaga aestiva",
+   "group": "warblers",
+   "isFamiliar": false,
+   "description": "Bright and quick: sweet, sweet, sweet, I'm so sweet.",
+   "aliases": [
+    "northern yellow warbler"
+   ]
+  },
+  {
+   "id": "chestnut-sided-warbler",
+   "name": "Chestnut-sided Warbler",
+   "scientificName": "Setophaga pensylvanica",
+   "group": "warblers",
+   "isFamiliar": false,
+   "description": "Ends with a strong flourish: pleased, pleased, pleased to MEETcha.",
+   "aliases": []
+  },
+  {
+   "id": "american-redstart",
+   "name": "American Redstart",
+   "scientificName": "Setophaga ruticilla",
+   "group": "warblers",
+   "isFamiliar": false,
+   "description": "Short, thin notes that often end in a sharp downward sneeze.",
+   "aliases": []
+  },
+  {
+   "id": "black-and-white-warbler",
+   "name": "Black-and-white Warbler",
+   "scientificName": "Mniotilta varia",
+   "group": "warblers",
+   "isFamiliar": false,
+   "description": "Very high and squeaky, like a wheel turning: weesy, weesy, weesy.",
+   "aliases": []
+  },
+  {
+   "id": "magnolia-warbler",
+   "name": "Magnolia Warbler",
+   "scientificName": "Setophaga magnolia",
+   "group": "warblers",
+   "isFamiliar": false,
+   "description": "Short, sweet and soft: weety, weety, weeteo.",
+   "aliases": []
+  },
+  {
+   "id": "eastern-phoebe",
+   "name": "Eastern Phoebe",
+   "scientificName": "Sayornis phoebe",
+   "group": "flycatchers",
+   "isFamiliar": true,
+   "description": "A raspy fee-bee, the second half rough or stuttered.",
+   "aliases": []
+  },
+  {
+   "id": "eastern-wood-pewee",
+   "name": "Eastern Wood-Pewee",
+   "scientificName": "Contopus virens",
+   "group": "flycatchers",
+   "isFamiliar": false,
+   "description": "A slow, clear, sliding pee-a-wee.",
+   "aliases": [
+    "wood pewee"
+   ]
+  },
+  {
+   "id": "willow-flycatcher",
+   "name": "Willow Flycatcher",
+   "scientificName": "Empidonax traillii",
+   "group": "flycatchers",
+   "isFamiliar": false,
+   "description": "A sneezy fitz-bew, with the stress at the front.",
+   "aliases": []
+  },
+  {
+   "id": "alder-flycatcher",
+   "name": "Alder Flycatcher",
+   "scientificName": "Empidonax alnorum",
+   "group": "flycatchers",
+   "isFamiliar": false,
+   "description": "A burry fee-BEE-o, with the stress in the middle.",
+   "aliases": []
+  },
+  {
+   "id": "least-flycatcher",
+   "name": "Least Flycatcher",
+   "scientificName": "Empidonax minimus",
+   "group": "flycatchers",
+   "isFamiliar": false,
+   "description": "A dry, snappy che-BEK, repeated quickly.",
+   "aliases": []
+  },
+  {
+   "id": "black-capped-chickadee",
+   "name": "Black-capped Chickadee",
+   "scientificName": "Poecile atricapillus",
+   "group": "feeder",
+   "isFamiliar": true,
+   "description": "A buzzy chick-a-dee-dee, or a clear two-note fee-bee.",
+   "aliases": []
+  },
+  {
+   "id": "carolina-chickadee",
+   "name": "Carolina Chickadee",
+   "scientificName": "Poecile carolinensis",
+   "group": "feeder",
+   "isFamiliar": false,
+   "description": "A faster, higher chick-a-dee, or a four-note fee-bee fee-bay.",
+   "aliases": []
+  },
+  {
+   "id": "tufted-titmouse",
+   "name": "Tufted Titmouse",
+   "scientificName": "Baeolophus bicolor",
+   "group": "feeder",
+   "isFamiliar": false,
+   "description": "A clear peter-peter-peter, or nasal scolding.",
+   "aliases": []
+  },
+  {
+   "id": "white-breasted-nuthatch",
+   "name": "White-breasted Nuthatch",
+   "scientificName": "Sitta carolinensis",
+   "group": "feeder",
+   "isFamiliar": false,
+   "description": "A low, nasal yank, yank.",
+   "aliases": []
+  },
+  {
+   "id": "red-breasted-nuthatch",
+   "name": "Red-breasted Nuthatch",
+   "scientificName": "Sitta canadensis",
+   "group": "feeder",
+   "isFamiliar": false,
+   "description": "A small tin horn: ank, ank, ank.",
+   "aliases": []
+  },
+  {
+   "id": "canada-goose",
+   "name": "Canada Goose",
+   "scientificName": "Branta canadensis",
+   "group": "buglers",
+   "isFamiliar": true,
+   "description": "A deep, two-part ha-ronk.",
+   "aliases": [
+    "canadian goose"
+   ]
+  },
+  {
+   "id": "snow-goose",
+   "name": "Snow Goose",
+   "scientificName": "Anser caerulescens",
+   "group": "buglers",
+   "isFamiliar": false,
+   "description": "Higher, nasal, single-note honks from a noisy flock.",
+   "aliases": []
+  },
+  {
+   "id": "tundra-swan",
+   "name": "Tundra Swan",
+   "scientificName": "Cygnus columbianus",
+   "group": "buglers",
+   "isFamiliar": false,
+   "description": "Mellow, hooting, high-pitched woo-ho calls.",
+   "aliases": []
+  },
+  {
+   "id": "sandhill-crane",
+   "name": "Sandhill Crane",
+   "scientificName": "Antigone canadensis",
+   "group": "buglers",
+   "isFamiliar": false,
+   "description": "A loud, rolling, wooden bugle that carries for miles.",
+   "aliases": []
+  }
+ ]
+}
